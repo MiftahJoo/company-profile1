@@ -33,12 +33,12 @@ class PublicController extends Controller
     public function storeMessage(Request $request): RedirectResponse
     {
         $validated = $request->validate([
-            'sender_name'  => 'required|string|max:100',
+            'sender_name' => 'required|string|max:100',
             'sender_email' => 'required|email|max:100',
             'subject'      => 'required|string|max:150',
             'message_body' => 'required|string|min:10',
         ], [
-            'sender_name.required'  => 'Nama lengkap wajib diisi.',
+            'sender_name.required' => 'Nama lengkap wajib diisi.',
             'sender_email.required' => 'Alamat email wajib diisi.',
             'sender_email.email'    => 'Format alamat email tidak valid.',
             'subject.required'      => 'Subjek pesan wajib diisi.',

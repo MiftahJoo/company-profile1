@@ -1,519 +1,587 @@
+
 @extends('layouts.app')
 
-@section('title', 'Beranda — ' . \App\Models\CompanySetting::getVal('company_name', 'Nusantara Digital Solution'))
+@section('title', 'Beranda — Sriwijaya Digital Solution')
 
 @section('content')
 
-    <!-- 1. HERO SECTION -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center gy-4">
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-slate-950 border-b border-slate-700 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
 
-                <div class="col-lg-7">
-
-                    <span class="badge bg-info text-dark fw-semibold px-3 py-2 rounded-pill mb-3">
-                        <i class="bi bi-shield-check me-1"></i>
-                        Enterprise IT & Cybersecurity Partner
-                    </span>
-
-                    <h1 class="display-5 fw-bold mb-3">
-                        {{ \App\Models\CompanySetting::getVal('company_tagline', 'Mitra Transformasi Rekayasa Web & Keamanan Siber') }}
-                    </h1>
-
-                    <p class="lead text-light opacity-75 mb-4">
-                        {{ \App\Models\CompanySetting::getVal('about_us') }}
-                    </p>
-
-                    <div class="d-flex flex-wrap gap-3">
-
-                        <a href="#portfolio" class="btn btn-info btn-lg text-dark fw-bold px-4">
-                            Lihat Portofolio
-                            <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-
-                        <a href="#services" class="btn btn-outline-light btn-lg px-4">
-                            Layanan Kami
-                        </a>
-
-                    </div>
-
+            <!-- LOGO -->
+            <a href="#beranda" class="flex items-center gap-2">
+                <div class="bg-blue-600 text-white rounded-lg p-2 font-bold">
+                    S
                 </div>
+                <span class="font-bold text-white">
+                    Sriwijaya <span class="text-amber-400">Digital</span>
+                </span>
+            </a>
 
-                <div class="col-lg-5 text-center">
+            <!-- MENU -->
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <a href="#beranda" class="text-slate-300 hover:text-white transition">Beranda</a>
+                <a href="#tentang" class="text-slate-300 hover:text-white transition">Tentang</a>
+                <a href="#layanan" class="text-slate-300 hover:text-white transition">Layanan</a>
+                <a href="#portofolio" class="text-slate-300 hover:text-white transition">Portofolio</a>
 
-                    <div class="p-4 bg-white bg-opacity-10 rounded-4 border border-light border-opacity-25 shadow-lg">
-
-                        <i class="bi bi-code-square display-1 text-info"></i>
-
-                        <h4 class="mt-3 fw-bold">
-                            Arsitektur Modern & Aman
-                        </h4>
-
-                        <p class="small text-light opacity-75 mb-0">
-                            Dibangun dengan standar industri Laravel MVC,
-                            RESTful API, dan proteksi OWASP Top 10.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-
-    <!-- 2. ABOUT & STATS SECTION -->
-    <section id="about" class="py-5 bg-light border-bottom">
-
-        <div class="container py-3">
-
-            <div class="row text-center g-4">
-
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded-4 shadow-sm">
-
-                        <h2 class="fw-bold text-primary mb-1">
-                            50+
-                        </h2>
-
-                        <p class="text-muted mb-0">
-                            Sistem Informasi Terimplementasi
-                        </p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded-4 shadow-sm">
-
-                        <h2 class="fw-bold text-primary mb-1">
-                            99.9%
-                        </h2>
-
-                        <p class="text-muted mb-0">
-                            Uptime Cloud & Server Architecture
-                        </p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="p-4 bg-white rounded-4 shadow-sm">
-
-                        <h2 class="fw-bold text-primary mb-1">
-                            24/7
-                        </h2>
-
-                        <p class="text-muted mb-0">
-                            Monitoring & Incident Response
-                        </p>
-
-                    </div>
-                </div>
-
+                <a href="#kontak"
+                   class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg transition">
+                    Hubungi Kami
+                </a>
             </div>
 
         </div>
+    </div>
+</nav>
 
-    </section>
+
+<!-- 1. HERO SECTION -->
+<section id="beranda" class="bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white pt-32 pb-20 lg:pt-40 lg:pb-28 scroll-mt-16">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+        <span class="inline-block px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4">
+            Solusi Teknologi Terintegrasi
+        </span>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
+            Akselerasi Bisnis Anda Bersama
+            <span class="text-amber-400">Mitra Digital</span> Terpercaya
+        </h1>
+
+        <p class="mt-6 text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            Kami membantu perusahaan merancang, membangun, dan mengelola sistem informasi berbasis web serta infrastruktur cloud berstandar industri.
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+
+            <a href="#layanan" class="px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg transition">
+                Jelajahi Layanan Kami
+            </a>
+
+            <a href="#portofolio" class="px-6 py-3 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold transition">
+                Lihat Portofolio Proyek
+            </a>
+
+        </div>
+
+    </div>
+</section>
 
 
-    <!-- 3. SERVICES SECTION (DYNAMIC DATABASE) -->
-    <section id="services" class="py-5">
+<!-- 2. TENTANG KAMI -->
+<section id="tentang" class="py-16 bg-white border-b border-slate-200 scroll-mt-16">
 
-        <div class="container py-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <div class="text-center max-w-700 mx-auto mb-5">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
-                <h6 class="text-primary fw-bold text-uppercase">
-                    Layanan Unggulan
-                </h6>
+            <div>
 
-                <h2 class="fw-bold">
-                    Solusi Teknologi End-to-End
+                <h2 class="text-sm font-bold text-blue-700 uppercase tracking-wider">
+                    Tentang Perusahaan
                 </h2>
 
-                <p class="text-muted">
-                    Kami merancang, membangun, dan mengamankan
-                    infrastruktur digital organisasi Anda.
+                <h3 class="mt-2 text-3xl font-extrabold text-slate-900">
+                    Mengapa Memilih Sriwijaya Digital?
+                </h3>
+
+                <p class="mt-4 text-slate-600 leading-relaxed">
+                    Didirikan di Palembang, kami berfokus pada pengembangan perangkat lunak kustom yang dirancang khusus mengikuti proses bisnis unik setiap klien.
                 </p>
+
+                <div class="mt-6 grid grid-cols-3 gap-4 text-center border-t border-slate-100 pt-6">
+
+                    <div>
+                        <p class="text-3xl font-extrabold text-blue-700">
+                            {{ $portfolios->count() }}+
+                        </p>
+                        <p class="text-xs text-slate-500 mt-1">Proyek Tercatat</p>
+                    </div>
+
+                    <div>
+                        <p class="text-3xl font-extrabold text-blue-700">
+                            {{ $services->count() }}
+                        </p>
+                        <p class="text-xs text-slate-500 mt-1">Layanan Inti</p>
+                    </div>
+
+                    <div>
+                        <p class="text-3xl font-extrabold text-blue-700">
+                            {{ $categories->count() }}
+                        </p>
+                        <p class="text-xs text-slate-500 mt-1">Bidang Keahlian</p>
+                    </div>
+
+                </div>
 
             </div>
 
-            <div class="row g-4">
+            <div class="bg-slate-100 rounded-2xl p-8 border border-slate-200">
 
-                @forelse ($services as $service)
+                <h4 class="font-bold text-slate-900 text-lg mb-3">
+                    Visi & Komitmen Kami
+                </h4>
 
-                    <div class="col-md-4">
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                    Menjadi pelopor ekosistem teknologi informasi yang memberdayakan instansi dan pelaku usaha lokal agar mampu bersaing di tingkat nasional maupun global.
+                </p>
 
-                        <div class="card h-100 p-4 rounded-4 service-card shadow-sm">
+                <ul class="space-y-2 text-sm text-slate-700">
+                    <li>✓ Arsitektur kode bersih dan mudah dikembangkan (Scalable MVC)</li>
+                    <li>✓ Keamanan data berlapis dan pengujian menyeluruh</li>
+                    <li>✓ Dokumentasi teknis lengkap dan pelatihan pengguna</li>
+                </ul>
 
-                            <div class="icon-box mb-3">
+            </div>
 
-                                <i class="{{ $service->icon }}"></i>
+        </div>
 
-                            </div>
+    </div>
+</section>
 
-                            <span class="badge bg-info-subtle text-primary mb-2">
-                                {{ $service->category->name ?? 'Layanan' }}
+
+<!-- 3. LAYANAN KAMI -->
+<section id="layanan" class="py-16 bg-slate-50 scroll-mt-16">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-12">
+
+            <h2 class="text-sm font-bold text-blue-700 uppercase tracking-wider">
+                Katalog Layanan
+            </h2>
+
+            <h3 class="mt-2 text-3xl font-extrabold text-slate-900">
+                Solusi Lengkap Kebutuhan IT Anda
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-500">
+                Menampilkan {{ $services->count() }} layanan profesional dari database kami.
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            @forelse($services as $service)
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 hover:shadow-md transition flex flex-col justify-between">
+
+                    <div>
+
+                        <div class="flex items-center justify-between mb-4">
+
+                            <span class="text-xs font-semibold px-2.5 py-1 bg-blue-50 text-blue-700 rounded-md">
+                                {{ $service->category->name }}
                             </span>
 
-                            <h5 class="fw-bold">
-                                {{ $service->title }}
-                            </h5>
+                            <span class="text-xs text-slate-400 font-mono">
+                                #{{ $service->icon ?? 'service' }}
+                            </span>
 
-                            <p class="text-muted small mb-0">
-                                {{ $service->description }}
+                        </div>
+
+                        <h4 class="text-lg font-bold text-slate-900">
+                            {{ $service->title }}
+                        </h4>
+
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            {{ $service->description }}
+                        </p>
+
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-100">
+
+                        <a href="#kontak" class="text-xs font-semibold text-blue-700 hover:text-blue-900">
+                            Tanya Layanan Ini →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            @empty
+
+                <div class="col-span-3 text-center py-12 bg-white rounded-xl border border-dashed border-slate-300">
+                    <p class="text-slate-500 text-sm">
+                        Belum ada data layanan yang tersedia di database.
+                    </p>
+                </div>
+
+            @endforelse
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 4. PORTFOLIO -->
+<section id="portofolio" class="py-16 bg-white border-t border-slate-200 scroll-mt-16">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-12">
+
+            <h2 class="text-sm font-bold text-blue-700 uppercase tracking-wider">
+                Portofolio Proyek
+            </h2>
+
+            <h3 class="mt-2 text-3xl font-extrabold text-slate-900">
+                Karya Terbaik yang Telah Kami Selesaikan
+            </h3>
+
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            @forelse($portfolios as $portfolio)
+
+                <article class="bg-slate-50 rounded-xl overflow-hidden border border-slate-200 flex flex-col justify-between">
+
+                    <div>
+
+                        <div class="h-44 bg-gradient-to-r from-blue-900 to-slate-800 flex items-center justify-center p-6 text-center">
+
+                            <span class="text-white/90 font-bold text-base tracking-wide">
+                                {{ $portfolio->title }}
+                            </span>
+
+                        </div>
+
+                        <div class="p-6">
+
+                            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+
+                                <span class="font-semibold text-blue-700">
+                                    {{ $portfolio->category->name }}
+                                </span>
+
+                                <span>
+                                    {{ $portfolio->completed_date->format('d M Y') }}
+                                </span>
+
+                            </div>
+
+                            <h4 class="text-lg font-bold text-slate-900">
+                                {{ $portfolio->title }}
+                            </h4>
+
+                            <p class="text-xs font-medium text-slate-500 mt-1">
+                                Klien: {{ $portfolio->client_name }}
+                            </p>
+
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                {{ $portfolio->description }}
                             </p>
 
                         </div>
 
                     </div>
 
-                @empty
+                    <div class="px-6 pb-5 pt-3 border-t border-slate-200/70 flex justify-between items-center">
 
-                    <div class="col-12 text-center">
+                        @if($portfolio->project_url)
 
-                        <p class="text-muted">
-                            Belum ada data layanan tersedia.
-                        </p>
+                            <a href="{{ $portfolio->project_url }}" target="_blank" class="text-xs font-semibold text-blue-700 hover:underline">
+                                Kunjungi Proyek ↗
+                            </a>
+
+                        @else
+
+                            <span class="text-xs text-slate-400 italic">
+                                Proyek Internal (Non-Publik)
+                            </span>
+
+                        @endif
 
                     </div>
 
-                @endforelse
+                </article>
 
-            </div>
+            @empty
+
+                <div class="col-span-3 text-center py-12 bg-slate-50 rounded-xl border border-dashed border-slate-300">
+                    <p class="text-slate-500 text-sm">
+                        Belum ada data portofolio yang ditambahkan.
+                    </p>
+                </div>
+
+            @endforelse
 
         </div>
 
-    </section>
+    </div>
+</section>
 
 
-    <!-- 4. PORTFOLIO SHOWCASE SECTION (DYNAMIC DATABASE) -->
-    <section id="portfolio" class="py-5 bg-light">
+<!-- 5. HUBUNGI KAMI -->
+<section id="kontak" class="py-16 bg-slate-900 text-white scroll-mt-16">
 
-        <div class="container py-4">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5">
+        <div class="text-center mb-10">
 
+            <h2 class="text-sm font-bold text-amber-400 uppercase tracking-wider">
+                Hubungi Kami
+            </h2>
+
+            <h3 class="mt-2 text-3xl font-extrabold">
+                Mulai Diskusikan Proyek Anda Hari Ini
+            </h3>
+
+            <p class="mt-2 text-sm text-slate-400">
+                Silakan isi formulir di bawah ini untuk menghubungi tim kami.
+            </p>
+
+        </div>
+
+
+        <!-- PESAN BERHASIL -->
+        @if(session('success'))
+
+            <div class="mb-6 p-4 rounded-xl bg-emerald-500/20 border border-emerald-400 text-emerald-200 text-sm font-medium">
+                ✓ {{ session('success') }}
+            </div>
+
+        @endif
+
+
+        <!-- FORM KONTAK -->
+        <form action="{{ route('contact.store') }}" method="POST" class="bg-slate-800/90 p-8 rounded-2xl border border-slate-700 shadow-xl space-y-5">
+
+            @csrf
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                <!-- NAMA -->
                 <div>
 
-                    <h6 class="text-primary fw-bold text-uppercase">
-                        Rekam Jejak Karya
-                    </h6>
+                    <label for="sender_name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                        Nama Lengkap *
+                    </label>
 
-                    <h2 class="fw-bold mb-0">
-                        Portofolio Proyek Terpilih
-                    </h2>
+                    <input type="text" id="sender_name" name="sender_name" value="{{ old('sender_name') }}"
+                           placeholder="Contoh: Rahmat Hidayat"
+                           class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border @error('sender_name') border-rose-500 @else border-slate-700 @enderror text-white text-sm focus:outline-none focus:border-blue-500">
+
+                    @error('sender_name')
+                        <p class="text-rose-400 text-xs mt-1">{{ $message }}</p>
+                    @enderror
 
                 </div>
 
-                <p class="text-muted mb-0 mt-2 mt-md-0">
-                    Bukti nyata implementasi sistem pada berbagai mitra institusi.
+
+                <!-- EMAIL -->
+                <div>
+
+                    <label for="sender_email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                        Alamat Email *
+                    </label>
+
+                    <input type="email" id="sender_email" name="sender_email" value="{{ old('sender_email') }}"
+                           placeholder="nama@perusahaan.com"
+                           class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border @error('sender_email') border-rose-500 @else border-slate-700 @enderror text-white text-sm focus:outline-none focus:border-blue-500">
+
+                    @error('sender_email')
+                        <p class="text-rose-400 text-xs mt-1">{{ $message }}</p>
+                    @enderror
+
+                </div>
+
+            </div>
+
+
+            <!-- SUBJEK -->
+            <div>
+
+                <label for="subject" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Subjek / Keperluan *
+                </label>
+
+                <input type="text" id="subject" name="subject" value="{{ old('subject') }}"
+                       placeholder="Contoh: Konsultasi Pembuatan Aplikasi ERP"
+                       class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border @error('subject') border-rose-500 @else border-slate-700 @enderror text-white text-sm focus:outline-none focus:border-blue-500">
+
+                @error('subject')
+                    <p class="text-rose-400 text-xs mt-1">{{ $message }}</p>
+                @enderror
+
+            </div>
+
+
+            <!-- ISI PESAN -->
+            <div>
+
+                <label for="message_body" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Detail Pesan / Kebutuhan Proyek *
+                </label>
+
+                <textarea id="message_body" name="message_body" rows="4"
+                          placeholder="Tuliskan gambaran kebutuhan sistem atau pertanyaan Anda..."
+                          class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border @error('message_body') border-rose-500 @else border-slate-700 @enderror text-white text-sm focus:outline-none focus:border-blue-500">{{ old('message_body') }}</textarea>
+
+                @error('message_body')
+                    <p class="text-rose-400 text-xs mt-1">{{ $message }}</p>
+                @enderror
+
+            </div>
+
+
+            <!-- TOMBOL KIRIM -->
+            <div class="pt-2">
+
+                <button type="submit" class="w-full md:w-auto px-8 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm shadow-lg transition">
+                    Kirim Pesan Sekarang
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</section>
+
+
+<!-- 6. FOOTER -->
+<footer class="bg-slate-950 text-slate-400 pt-12 pb-6">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10">
+
+            <!-- TENTANG KAMI -->
+            <div>
+
+                <div class="flex items-center gap-2 mb-4">
+
+                    <div class="bg-blue-600 text-white rounded-lg p-2 font-bold">
+                        S
+                    </div>
+
+                    <h3 class="text-white font-bold text-lg">
+                        Sriwijaya Digital Solution
+                    </h3>
+
+                </div>
+
+                <p class="text-sm leading-relaxed">
+                    Mitra rekayasa perangkat lunak, sistem informasi kustom,
+                    dan audit keamanan teknologi digital di Palembang,
+                    Sumatera Selatan.
                 </p>
 
             </div>
 
-            <div class="row g-4">
 
-                @forelse ($portfolios as $portfolio)
+            <!-- TAUTAN CEPAT -->
+            <div>
 
-                    <div class="col-md-6">
+                <h3 class="text-white font-bold text-sm uppercase mb-4">
+                    Tautan Cepat
+                </h3>
 
-                        <div class="card h-100 rounded-4 overflow-hidden portfolio-card shadow-sm">
+                <ul class="space-y-2 text-sm">
 
-                            <div class="bg-secondary bg-opacity-25 d-flex align-items-center justify-content-center"
-                                 style="height: 220px;">
+                    <li>
+                        <a href="#beranda" class="hover:text-blue-400 transition">
+                            Beranda
+                        </a>
+                    </li>
 
-                                <i class="bi bi-laptop fs-1 text-secondary"></i>
+                    <li>
+                        <a href="#tentang" class="hover:text-blue-400 transition">
+                            Tentang Perusahaan
+                        </a>
+                    </li>
 
-                            </div>
+                    <li>
+                        <a href="#layanan" class="hover:text-blue-400 transition">
+                            Katalog Layanan
+                        </a>
+                    </li>
 
-                            <div class="card-body p-4">
+                    <li>
+                        <a href="#portofolio" class="hover:text-blue-400 transition">
+                            Portofolio Proyek
+                        </a>
+                    </li>
 
-                                <span class="badge bg-primary-subtle text-primary mb-2">
+                    <li>
+                        <a href="#kontak" class="hover:text-blue-400 transition">
+                            Konsultasi Proyek
+                        </a>
+                    </li>
 
-                                    {{ $portfolio->category->name ?? 'Proyek' }}
+                </ul>
 
-                                </span>
+            </div>
 
-                                <h5 class="fw-bold">
-                                    {{ $portfolio->title }}
-                                </h5>
 
-                                <p class="text-muted small">
+            <!-- KONTAK RESMI -->
+            <div>
 
-                                    Klien:
-                                    <strong>
-                                        {{ $portfolio->client_name }}
-                                    </strong>
+                <h3 class="text-white font-bold text-sm uppercase mb-4">
+                    Kontak Resmi
+                </h3>
 
-                                    — {{ $portfolio->description }}
+                <ul class="space-y-3 text-sm">
 
-                                </p>
+                    <li>
+                        <span class="text-blue-500">●</span>
+                        Palembang, Sumatera Selatan
+                    </li>
 
-                                @if ($portfolio->completed_date)
+                    <li>
+                        <span class="text-blue-500">✉</span>
+                        sriwijayadigital.co.id
+                    </li>
 
-                                    <p class="text-muted small mb-2">
+                    <li>
+                        <span class="text-blue-500">☎</span>
+                        +62 711 1234 5678
+                    </li>
 
-                                        <i class="bi bi-calendar-event me-1"></i>
-
-                                        {{ $portfolio->completed_date->format('d M Y') }}
-
-                                    </p>
-
-                                @endif
-
-                                @if ($portfolio->project_url)
-
-                                    <a href="{{ $portfolio->project_url }}"
-                                       target="_blank"
-                                       class="btn btn-outline-primary btn-sm mt-2">
-
-                                        Lihat Proyek
-                                        <i class="bi bi-arrow-up-right ms-1"></i>
-
-                                    </a>
-
-                                @endif
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                @empty
-
-                    <div class="col-12 text-center">
-
-                        <p class="text-muted">
-                            Belum ada data portofolio tersedia.
-                        </p>
-
-                    </div>
-
-                @endforelse
+                </ul>
 
             </div>
 
         </div>
 
-    </section>
 
+        <!-- COPYRIGHT -->
+        <div class="border-t border-slate-800 pt-5 flex flex-col md:flex-row justify-between gap-3 text-xs">
 
-    <!-- 5. CONTACT / INQUIRY SECTION -->
-    <section id="kontak" class="py-5">
+            <p>
+                © {{ date('Y') }} Sriwijaya Digital Solution. All rights reserved.
+            </p>
 
-        <div class="container py-4">
-
-            <div class="row justify-content-center">
-
-                <div class="col-lg-8">
-
-                    <div class="card border-0 shadow rounded-4 p-4 p-md-5">
-
-                        <div class="text-center mb-4">
-
-                            <h3 class="fw-bold">
-                                Mulai Diskusi Proyek Anda
-                            </h3>
-
-                            <p class="text-muted small">
-                                Kirimkan kebutuhan spesifikasi sistem Anda,
-                                tim engineer kami akan segera merespons.
-                            </p>
-
-                        </div>
-
-
-                        <!-- NOTIFIKASI BERHASIL -->
-                        @if (session('success'))
-
-                            <div class="alert alert-success alert-dismissible fade show"
-                                 role="alert">
-
-                                <i class="bi bi-check-circle-fill me-2"></i>
-
-                                {{ session('success') }}
-
-                                <button type="button"
-                                        class="btn-close"
-                                        data-bs-dismiss="alert">
-                                </button>
-
-                            </div>
-
-                        @endif
-
-
-                        <!-- FORM VALIDASI -->
-                        @if ($errors->any())
-
-                            <div class="alert alert-danger">
-
-                                <strong>
-                                    Pengiriman pesan gagal!
-                                </strong>
-
-                                <ul class="mb-0 mt-2">
-
-                                    @foreach ($errors->all() as $error)
-
-                                        <li>{{ $error }}</li>
-
-                                    @endforeach
-
-                                </ul>
-
-                            </div>
-
-                        @endif
-
-
-                        <!-- FORMULIR KONTAK -->
-                        <form action="{{ route('contact.store') }}" method="POST">
-
-                            @csrf
-
-                            <div class="row g-3">
-
-                                <!-- NAMA -->
-                                <div class="col-md-6">
-
-                                    <label class="form-label small fw-semibold">
-                                        Nama Lengkap
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        name="sender_name"
-                                        class="form-control @error('sender_name') is-invalid @enderror"
-                                        placeholder="Nama Anda / Instansi"
-                                        value="{{ old('sender_name') }}"
-                                        required
-                                    >
-
-                                    @error('sender_name')
-
-                                        <div class="invalid-feedback">
-                                            {{ $message }}
-                                        </div>
-
-                                    @enderror
-
-                                </div>
-
-
-                                <!-- EMAIL -->
-                                <div class="col-md-6">
-
-                                    <label class="form-label small fw-semibold">
-                                        Alamat Email
-                                    </label>
-
-                                    <input
-                                        type="email"
-                                        name="sender_email"
-                                        class="form-control @error('sender_email') is-invalid @enderror"
-                                        placeholder="nama@perusahaan.com"
-                                        value="{{ old('sender_email') }}"
-                                        required
-                                    >
-
-                                    @error('sender_email')
-
-                                        <div class="invalid-feedback">
-                                            {{ $message }}
-                                        </div>
-
-                                    @enderror
-
-                                </div>
-
-
-                                <!-- SUBJEK -->
-                                <div class="col-12">
-
-                                    <label class="form-label small fw-semibold">
-                                        Subjek Kebutuhan
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        name="subject"
-                                        class="form-control @error('subject') is-invalid @enderror"
-                                        placeholder="Misal: Pengembangan ERP / Audit Keamanan"
-                                        value="{{ old('subject') }}"
-                                        required
-                                    >
-
-                                    @error('subject')
-
-                                        <div class="invalid-feedback">
-                                            {{ $message }}
-                                        </div>
-
-                                    @enderror
-
-                                </div>
-
-
-                                <!-- PESAN -->
-                                <div class="col-12">
-
-                                    <label class="form-label small fw-semibold">
-                                        Rincian Pesan
-                                    </label>
-
-                                    <textarea
-                                        name="message_body"
-                                        class="form-control @error('message_body') is-invalid @enderror"
-                                        rows="4"
-                                        placeholder="Jelaskan gambaran singkat kebutuhan proyek Anda..."
-                                        required
-                                    >{{ old('message_body') }}</textarea>
-
-                                    @error('message_body')
-
-                                        <div class="invalid-feedback">
-                                            {{ $message }}
-                                        </div>
-
-                                    @enderror
-
-                                </div>
-
-
-                                <!-- TOMBOL KIRIM -->
-                                <div class="col-12 text-end">
-
-                                    <button
-                                        type="submit"
-                                        class="btn btn-primary px-4 py-2 fw-semibold"
-                                    >
-
-                                        <i class="bi bi-paperplane-fill me-1"></i>
-
-                                        Kirim Pesan
-
-                                    </button>
-
-                                </div>
-
-                            </div>
-
-                        </form>
-
-                    </div>
-
-                </div>
-
-            </div>
+            <p>
+                Praktikum Rekayasa Web — Full-Stack Laravel
+            </p>
 
         </div>
 
-    </section>
+    </div>
+
+</footer>
+
+
+<!-- 7. FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/62878995850699"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Hubungi kami melalui WhatsApp"
+   class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-full shadow-xl transition duration-300 hover:scale-105">
+
+    <span class="text-xl">☎</span>
+    <span class="font-semibold text-sm">WhatsApp</span>
+
+</a>
 
 @endsection
